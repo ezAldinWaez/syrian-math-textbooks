@@ -1,15 +1,17 @@
 # كتب الرياضيات السورية
 
-كتب الرياضيات المدرسية السورية بصيغة Markdown، مهيّأة للاستخدام المباشر مع النماذج اللغوية والوكلاء. تأتي المعادلات بصيغة LaTeX، وترتبط الرسوم بمواضعها في النص. تضم المجموعة حالياً جزأي كتاب الرياضيات للصف الثاني عشر (2021–2022).
+كتب الرياضيات المدرسية السورية بصيغة Markdown، مهيّأة للاستخدام المباشر مع النماذج اللغوية والوكلاء. تأتي المعادلات بصيغة LaTeX، وترتبط الرسوم بمواضعها في النص. تضم المجموعة جزأي كتاب الرياضيات للصف الثاني عشر (2021–2022) وكتابَي الحلول.
 
 | الكتاب | النص | فهرس القراءة | حزمة الإصدار |
 | --- | --- | --- | --- |
 | الرياضيات · الجزء الأول | [النص](books/grade-12/mathematics/part-1/book.md) | [الفهرس](books/grade-12/mathematics/part-1/INDEX.md) | [تنزيل ZIP](https://github.com/ezAldinWaez/syrian-math-textbooks/releases/download/books/grade-12-mathematics-part-1.zip) |
 | الرياضيات · الجزء الثاني | [النص](books/grade-12/mathematics/part-2/book.md) | [الفهرس](books/grade-12/mathematics/part-2/INDEX.md) | [تنزيل ZIP](https://github.com/ezAldinWaez/syrian-math-textbooks/releases/download/books/grade-12-mathematics-part-2.zip) |
+| حلول الرياضيات · الجزء الأول | [النص](books/grade-12/mathematics/part-1-sol/math12f1sol.md) | — | [تنزيل ZIP](https://github.com/ezAldinWaez/syrian-math-textbooks/releases/download/books/grade-12-mathematics-part-1-sol.zip) |
+| حلول الرياضيات · الجزء الثاني | [النص](books/grade-12/mathematics/part-2-sol/math12f2sol.md) | — | [تنزيل ZIP](https://github.com/ezAldinWaez/syrian-math-textbooks/releases/download/books/grade-12-mathematics-part-2-sol.zip) |
 
 ## القراءة والتنزيل
 
-نزّل حزمة الجزء المطلوب وأرفقها بالنموذج أو الوكيل. تبدأ القراءة من `INDEX.md` لتحديد الوحدة ونطاق أسطرها في `book.md`. إذا كانت الأداة تتطلب ملفات منفصلة، فكّ الحزمة وأرفق النص والفهرس ومجلد `images/` معاً. [صفحة الإصدار](https://github.com/ezAldinWaez/syrian-math-textbooks/releases/tag/books)
+نزّل الحزمة المطلوبة وأرفقها بالنموذج أو الوكيل. استخدم `INDEX.md` عند توفره لتحديد الوحدة ونطاق أسطرها. إذا كانت الأداة تتطلب ملفات منفصلة، فكّ الحزمة وأرفق النص ومجلد `images/` والفهرس إن وُجد. [صفحة الإصدار](https://github.com/ezAldinWaez/syrian-math-textbooks/releases/tag/books)
 
 ## المساهمة
 
